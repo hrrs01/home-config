@@ -19,11 +19,12 @@ in
 {
   home.packages = with pkgs; [
 
+    direnv
     bat
     ripgrep
     spotify
     brave
-    vivaldi
+    pkgs_unstable.vivaldi
     pkgs_unstable.protonmail-desktop
     internal.claude-code
     slack
@@ -50,6 +51,7 @@ in
 
     internal.zed-preview
     internal.easy-profiler
+    internal.solidcraft
 
     fend
     remmina
